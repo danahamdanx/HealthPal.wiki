@@ -155,19 +155,19 @@ Used to generate interactive API docs using Swagger UI.
 <h2 id="system-email-notifications">Outputs from System Email Notifications</h2>
 <ul>
   <li>Consultation Confirmation – Sent after booking a consultation with doctor info, date, and session details.</li>
-  <img width="450" height="450" alt="notification1" src="https://github.com/user-attachments/assets/a9fcd002-8b4f-4561-9440-d7e26c15caef" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="notification1" src="https://github.com/user-attachments/assets/a9fcd002-8b4f-4561-9440-d7e26c15caef" style="margin: 20px 0;" />
 
   <li>Therapy Session Reminders – Warns users before session start.</li>
-  <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/3e53f798-7678-42a3-8ba6-9e3c87971361" style="margin: 20px 0;" />
-  <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/9595182d-6bb7-4d2a-80db-8c0c8240a880" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/3e53f798-7678-42a3-8ba6-9e3c87971361" style="margin: 20px 0;" />
+  <img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/9595182d-6bb7-4d2a-80db-8c0c8240a880" style="margin: 20px 0;" />
 
   <li>Donation Confirmation Email – Includes invoice, donor details, and case summary.</li>
-  <img width="450" height="400" alt="notification2" src="https://github.com/user-attachments/assets/4ee23cac-b9a6-4ee8-9558-e1dded071fbc" style="margin: 20px 0;" />
-  <img width="450" height="400" alt="invoicepdf" src="https://github.com/user-attachments/assets/45152e05-8533-4eb6-9382-856c747d71ba" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="notification2" src="https://github.com/user-attachments/assets/4ee23cac-b9a6-4ee8-9558-e1dded071fbc" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="invoicepdf" src="https://github.com/user-attachments/assets/45152e05-8533-4eb6-9382-856c747d71ba" style="margin: 20px 0;" />
 
   <li>Equipment Request Updates – Notifies users when NGOs claim or approve requests.</li>
-  <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/2bc0b75c-58d9-4d86-a5c3-a0b9c1669fe0" style="margin: 20px 0;" />
-  <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/41241514-6b89-4a7e-a76d-737c9662a0bf" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/2bc0b75c-58d9-4d86-a5c3-a0b9c1669fe0" style="margin: 20px 0;" />
+  <img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/41241514-6b89-4a7e-a76d-737c9662a0bf" style="margin: 20px 0;" />
 </ul>
 
 <hr />
@@ -183,8 +183,8 @@ Complete API reference including endpoints, parameters, authentication, and exam
   </li>
 </ul>
 <img 
-  width="700" 
-  height="500" 
+  width="800" 
+  height="350" 
   alt="apis" 
   src="https://github.com/user-attachments/assets/823f4858-ce2c-4390-af74-41bb509154d2"
   style="display:block; margin: 20px 0;" 
