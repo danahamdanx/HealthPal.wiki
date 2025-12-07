@@ -194,4 +194,4 @@ Complete API reference including endpoints, parameters, authentication, and exam
 <p>
 Visual diagrams showing:
 </p>
-<img width="600" height="1000" alt="healthPal_ERD" src="https://github.com/user-attachments/assets/92fded18-2f38-48ec-9af9-732a54337bc1" style="margin: 20px 0;" />
+<img width="5100" height="1000" alt="Untitled diagram-2025-12-07-195724" src="https://github.com/user-attachments/assets/0bf387f9-4616-4246-aced-58bf1cdefc42" />
