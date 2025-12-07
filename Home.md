@@ -169,10 +169,6 @@ For complete API reference including endpoints, parameters, authentication, and 
 <p>
 HealthPal includes UML diagrams illustrating:
 
-![healthPal_ERD](https://github.com/user-attachments/assets/92fded18-2f38-48ec-9af9-732a54337bc1)
-
-
-
 </p>
 
 <ul>
@@ -181,5 +177,5 @@ HealthPal includes UML diagrams illustrating:
   <li>Workflow processes (donation, consultations, equipment requests)</li>
 </ul>
 
-<p>(Add your UML images in the Wiki "Images" folder and embed them.)</p>
+![healthPal_ERD](https://github.com/user-attachments/assets/92fded18-2f38-48ec-9af9-732a54337bc1)
 
