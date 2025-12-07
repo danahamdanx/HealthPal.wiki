@@ -30,7 +30,7 @@ All features are exposed through <strong>RESTful APIs</strong>, allowing seamles
 <h2>File Structure</h2>
 
 <p>Here is the detailed structure used for the HealthPal backend:</p>'
-<img width="371" height="590" alt="file struct" src="https://github.com/user-attachments/assets/af74fe50-76fb-4221-91b1-de6daa5457bb" />
+<img width="300" height="450" alt="file struct" src="https://github.com/user-attachments/assets/af74fe50-76fb-4221-91b1-de6daa5457bb" />
 
 
 <h3>config</h3>
@@ -137,12 +137,12 @@ The main entry point of the server, responsible for:
 
 <ul>
   <li><strong>Consultation Confirmation</strong> – Sent after a consultation is booked, with doctor info, date, and session details.</li>
-<img width="825" height="533" alt="notification1" src="https://github.com/user-attachments/assets/a9fcd002-8b4f-4561-9440-d7e26c15caef" />
+<img width="450" height="400" alt="notification1" src="https://github.com/user-attachments/assets/a9fcd002-8b4f-4561-9440-d7e26c15caef" />
 
   <li><strong>Therapy Session Reminders</strong> – Warns the user before session start.</li>
   <li><strong>Donation Confirmation Email</strong> – Provides invoice, donor details, and case summary.</li>
-<img width="718" height="572" alt="notification2" src="https://github.com/user-attachments/assets/4ee23cac-b9a6-4ee8-9558-e1dded071fbc" />
-<img width="882" height="768" alt="invoicepdf" src="https://github.com/user-attachments/assets/45152e05-8533-4eb6-9382-856c747d71ba" />
+<img width="450" height="400" alt="notification2" src="https://github.com/user-attachments/assets/4ee23cac-b9a6-4ee8-9558-e1dded071fbc" />
+<img width="450" height="400" alt="invoicepdf" src="https://github.com/user-attachments/assets/45152e05-8533-4eb6-9382-856c747d71ba" />
 
   <li><strong>Equipment Request Updates</strong> – Notifies users when NGOs claim or approve equipment requests.</li>
   <li><strong>Health Alerts</strong> – Sends critical community health notifications.</li>
@@ -163,7 +163,7 @@ For complete API reference including endpoints, parameters, authentication, and 
 
 <p>Swagger provides interactive documentation with request/response samples.</p>
 
-<img width="1383" height="856" alt="apis" src="https://github.com/user-attachments/assets/823f4858-ce2c-4390-af74-41bb509154d2" />
+<img width="1000" height="650" alt="apis" src="https://github.com/user-attachments/assets/823f4858-ce2c-4390-af74-41bb509154d2" />
 
 <h3>UML Diagrams</h3>
 <p>
