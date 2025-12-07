@@ -55,7 +55,7 @@ Generated through automated services like <strong>Puppeteer</strong>.
 <h2>📁 <strong>src</strong></h2>
 <p>The main source code directory containing all application logic.</p>
 
-<h3 style="margin-top: 15px;"><strong>src/config/</strong></h3>
+<h3 style="margin-top: 15px;"><strong>src/config</strong></h3>
 <p>
 Holds configuration files such as database connections.  
 </p>
