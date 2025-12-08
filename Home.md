@@ -177,7 +177,7 @@ Used to generate interactive API docs using Swagger UI.
 Complete API reference including endpoints, parameters, authentication, and examples:
 </p>
 <ul>
-  <li><a href="http://localhost:5000/api-docs/" target="_blank" rel="noopener noreferrer">
+  <li><a href="https://danahamdanx.github.io/HealthPal/" target="_blank" rel="noopener noreferrer">
       Swagger UI (View API)
     </a>
   </li>
