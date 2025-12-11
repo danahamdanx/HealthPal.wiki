@@ -197,4 +197,4 @@ Stores sensitive environment variables, e.g.:
 
 <h2 id="uml-diagram">UML Diagram</h2>
 <p>Visual diagrams showing database structure, relationships, and feature interactions.</p>
-<img width="5100" height="1000" alt="ER and UML Diagram" src="https://github.com/user-attachments/assets/0bf387f9-4616-4246-aced-58bf1cdefc42" />
+<img width="5000" height="800" alt="Healthcare Platform _ Mermaid Chart-2025-12-11-190401" src="https://github.com/user-attachments/assets/8661bdcb-ce43-40c2-9676-4c58c3e2f029" />
