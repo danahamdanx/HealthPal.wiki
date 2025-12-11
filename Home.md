@@ -4,6 +4,7 @@
 <ul>
   <li><a href="#introduction">Introduction</a></li>
   <li><a href="#file-structure">File Structure</a></li>
+  <li><a href="#features-explained">Features Explained</a></li>
   <li><a href="#system-email-notifications">Outputs from System Email Notifications</a></li>
   <li><a href="#api-documentation">API Documentation</a></li>
   <li><a href="#uml-diagram">UML Diagram</a></li>
@@ -152,10 +153,7 @@ Stores sensitive environment variables, e.g.:
   <li>Starts the server</li>
 </ul>
 
-
-
-<hr />
-
+<hr /> <h2 id="features-explained">Features Overview</h2> <h3>Core Capabilities</h3> <ul> <li><strong>Account & Role Management:</strong> Secure authentication with hashed passwords and JWT sessions. Users have defined roles (Admin, Doctor, Patient, NGO, Donor) with controlled access to sensitive actions. Supports logout and token revocation for security.</li> <li><strong>Consultations & Therapy:</strong> Schedule and track patient consultations with structured notes on symptoms, diagnosis, treatments, and follow-ups. Therapy sessions record duration, focus, progress, and recurring appointments, enabling ongoing patient care.</li> <li><strong>NGO Cases & Donations:</strong> NGOs manage medical cases, track resource needs, targets, and updates. Donors contribute directly, while analytics and summaries monitor funding and case progress. NGOs can verify claims for transparency.</li> <li><strong>Medical Requests & Equipment:</strong> Patients submit requests with urgency and details. NGOs and donors can approve and fulfill requests. Inventory and status tracking, plus alerts, streamline support and ensure timely delivery.</li> <li><strong>Workshops & Health Education:</strong> Host workshops with schedules, registration, and attendance management. Patients, doctors, and donors receive notifications to ensure active engagement in health programs.</li> <li><strong>Health Content & Guides:</strong> Publish categorized articles and guides, supporting images and multiple languages for accessible, accurate health information.</li> <li><strong>Alerts & Notifications:</strong> Automated alerts for consultations, therapy, donations, equipment, and public health updates. Includes severity, regions, and expiration for timely communication.</li> <li><strong>Reports & PDF Generation:</strong> Generate PDFs for consultations, therapy sessions, and donation receipts. Supports clinical, administrative, and financial documentation.</li> <li><strong>Role-Specific Dashboards:</strong> Tailored views for each role: <ul> <li><strong>Patients:</strong> Track consultations, therapy, and medical requests.</li> <li><strong>Doctors:</strong> View schedules, patient lists, and session summaries.</li> <li><strong>NGOs:</strong> Monitor cases, donations, and claims.</li> <li><strong>Donors:</strong> Track contributions, supported cases, and totals.</li> </ul> Dashboards provide quick access to key actions and metrics.</li> <li><strong>Security & Auditing:</strong> Logs track all actions with timestamps, user info, and status. Token blacklisting prevents session reuse. Role-based access ensures users see only relevant data, maintaining accountability and compliance.</li> </ul>
 
 <h2 id="system-email-notifications">Outputs from System Email Notifications</h2>
 <ul>
