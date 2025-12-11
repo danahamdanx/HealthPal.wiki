@@ -43,10 +43,23 @@ This structure allows HealthPal to maintain modularity, separation of concerns, 
 The backend of <strong>HealthPal</strong> is organized for clarity and maintainability:
 </p>
 
-<img width="300" height="450" alt="file struct" src="https://github.com/user-attachments/assets/af74fe50-76fb-4221-91b1-de6daa5457bb" style="margin: 20px 0;" />
+<img width="300" height="650" alt="image" src="https://github.com/user-attachments/assets/b10ca490-50a7-45d1-ac14-dd6f50166010" />
 
 <h3><strong>assets</strong></h3>
-<p>Static images and files used in documentation, emails, or previews (e.g., logos).</p>
+<p>Static files used for documentation, emails, previews, and API references.</p>
+<ul>
+  <li><strong>images</strong> – Logos, icons, screenshots</li>
+</ul>
+<h3><strong>docs</strong></h3>
+<ul>
+<p><strong>docs/swagger.yaml</strong></p>
+<li>Contains full OpenAPI documentation used for generating interactive Swagger UI for API testing and reference.</li>
+</ul>
+<ul>
+<p><strong>docs/index.html</strong><p>
+<li>The entry point for Swagger UI that reads <code>swagger.yaml</code> and renders the interactive API documentation.</li>
+</ul>
+
 
 <h2>📁 <strong>src</strong></h2>
 <p>Main source code directory containing all application logic.</p>
@@ -76,8 +89,7 @@ Contains all business logic for each feature. Examples include:
   <li>NGO support and claim verification</li>
   <li>Health articles and alerts processing</li>
   <li>Report generation for PDF documents</li>
-  <li>Dashboard according to role base</li>
-
+  <li>Role-based dashboards</li>
 </ul>
 <p>
 Services interact with models to fetch or update data and are reusable across multiple controllers.
@@ -88,7 +100,6 @@ Services interact with models to fetch or update data and are reusable across mu
 Define the database schema and handle CRUD operations on <strong>MySQL</strong>.  
 Each table (users, patients, doctors, donations, cases, requests, therapy sessions, etc.) has a corresponding model that interacts with the database via SQL queries or an ORM.
 </p>
-
 
 <h3><strong>src/routes</strong></h3>
 <p>
@@ -141,20 +152,34 @@ Stores sensitive environment variables, e.g.:
   <li>Starts the server</li>
 </ul>
 
-<h3><strong>swagger.yaml</strong></h3>
-<p>
-Contains full OpenAPI documentation used for generating interactive Swagger UI for API testing and reference.
-</p>
+
 
 <hr />
+
 
 <h2 id="system-email-notifications">Outputs from System Email Notifications</h2>
 <ul>
   <li>Consultation Confirmation – Sent after booking a consultation.</li>
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/53e1f53d-93bb-47c5-8224-8a9828edd6da" />
+
   <li>Therapy Session Reminders – Notifies users before session start.</li>
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/902d6651-0bee-4dc8-8401-ade77d962271" />
+
   <li>Donation Confirmation Email – Includes invoice and case summary PDF.</li>
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/80db219f-1214-4ca9-99f2-c8218fe13f87" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/17ba860b-0d32-4c10-976b-6992f562cab9" />
+
   <li>Equipment Request Updates – Alerts when NGOs claim or approve requests.</li>
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/391400d2-ff6c-4305-9dc5-ac1e67113a83" />
+
+  <li>Consultation Report – Sent to the patient after the consultation is completed, summarizing the consultation details.</li>
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/e1612eff-e6d7-449c-9596-68448024c0c6" />
+
+  <li>Prescription – Sent to the patient after the consultation is completed, including prescribed medications and instructions.</li>
+<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/be3c9d7c-017b-4eba-a60f-68a4ccd709d6" />
+
 </ul>
+
 
 <hr />
 
@@ -166,6 +191,7 @@ Contains full OpenAPI documentation used for generating interactive Swagger UI f
     </a>
   </li>
 </ul>
+<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/f27ba47d-e03a-459d-8704-57f90dcf85a5" />
 
 <hr />
 
