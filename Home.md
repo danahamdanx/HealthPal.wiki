@@ -160,23 +160,23 @@ Stores sensitive environment variables, e.g.:
 <h2 id="system-email-notifications">Outputs from System Email Notifications</h2>
 <ul>
   <li>Consultation Confirmation – Sent after booking a consultation.</li>
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/53e1f53d-93bb-47c5-8224-8a9828edd6da" />
+<img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/53e1f53d-93bb-47c5-8224-8a9828edd6da" />
 
   <li>Therapy Session Reminders – Notifies users before session start.</li>
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/902d6651-0bee-4dc8-8401-ade77d962271" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/902d6651-0bee-4dc8-8401-ade77d962271" />
 
   <li>Donation Confirmation Email – Includes invoice and case summary PDF.</li>
-<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/80db219f-1214-4ca9-99f2-c8218fe13f87" />
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/17ba860b-0d32-4c10-976b-6992f562cab9" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/80db219f-1214-4ca9-99f2-c8218fe13f87" />
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/17ba860b-0d32-4c10-976b-6992f562cab9" />
 
   <li>Equipment Request Updates – Alerts when NGOs claim or approve requests.</li>
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/391400d2-ff6c-4305-9dc5-ac1e67113a83" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/391400d2-ff6c-4305-9dc5-ac1e67113a83" />
 
   <li>Consultation Report – Sent to the patient after the consultation is completed, summarizing the consultation details.</li>
-<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/e1612eff-e6d7-449c-9596-68448024c0c6" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/e1612eff-e6d7-449c-9596-68448024c0c6" />
 
   <li>Prescription – Sent to the patient after the consultation is completed, including prescribed medications and instructions.</li>
-<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/be3c9d7c-017b-4eba-a60f-68a4ccd709d6" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/be3c9d7c-017b-4eba-a60f-68a4ccd709d6" />
 
 </ul>
 
@@ -191,7 +191,7 @@ Stores sensitive environment variables, e.g.:
     </a>
   </li>
 </ul>
-<img width="2000" height="700" alt="image" src="https://github.com/user-attachments/assets/f27ba47d-e03a-459d-8704-57f90dcf85a5" />
+<img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/f27ba47d-e03a-459d-8704-57f90dcf85a5" />
 
 <hr />
 
