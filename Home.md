@@ -191,10 +191,18 @@ Stores sensitive environment variables, e.g.:
     </a>
   </li>
 </ul>
-<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/f27ba47d-e03a-459d-8704-57f90dcf85a5" />
+<img width="2000" height="700" alt="image" src="https://github.com/user-attachments/assets/f27ba47d-e03a-459d-8704-57f90dcf85a5" />
 
 <hr />
 
 <h2 id="uml-diagram">UML Diagram</h2>
 <p>Visual diagrams showing database structure, relationships, and feature interactions.</p>
-<img width="5000" height="800" alt="Healthcare Platform _ Mermaid Chart-2025-12-11-190401" src="https://github.com/user-attachments/assets/8661bdcb-ce43-40c2-9676-4c58c3e2f029" />
+
+<p>
+  <a href="https://www.mermaidchart.com/play#pako:eNq1V9tuGyEQ_ZVVpOatP-A3y9m0VhLbXTuVKkVCGCZrml1wgU1kpf33znrvwCZ2L37wZRjYc84MB_x6wRSHi8nFhw_RZ6CZ3a1oFsXJ1YMEfSVoqmn-ICN8YcL9Ok7W0WWULG_jdRWtQq_Vj_IlpI0KA5oIHq1uurixWsg0kjQHLwg5FZkX3VNjXpTmZEfNzh_dKemvpFVWB389yBb3arqZx4tNCf1qOdsskxp8G3fw76kVIO1fUODUwvGNqEeyFdr6BFKQHLQX3mZKcWIPe_8ZlHMNxpwoRQ5cMJqRnTBW6UO4Qtc3rVrlR62OqwdXDJf4-4qaPTCBPfY-mLZ0i09LU5ZNSaVr5hjyEMpUnQNPQ4qqaCyzkkQW-TZQiPPUDhPOhTH4iBO1XwSll_9C-TBoj-JjpqiNrLLYN_hk7F9-eqlm03VcbbEF7qvlot5kVdihxaiBEVZW2Aw8SFSnYAnNVSGtO6ipMMC9wabpLLVFj-NWqSx6Bi0eRZ9dW7EMcL9IIAb6i_WazK9bRTdQuqrBHJ6Dsl7fhIXpxyuWLr3SXazIoXtOGQmYXxKvZ8l8VWG8jDaf42S6-hZhVdZdlYZZrh9ilzAt9uNsGn9w6fSc9DrQwMqCebdgLVGmoexIQu2gADWhho8L3sBxD4Zwj6Abp9RCMWwHvMgQTPnTmVrUxpILWQQJ1ogeFSvGR3M8lwPGxQpdfvNGhBQWvZUwJRloOb5uWPS9VmnpBeS0mtRhRvFhWVbRxeqYxuv6DXgXX81n09soib_cx-vjKYzf5qs7PHqrpDqjTXAqqOFHgZvyjAo2mljIydAly0k_CirRZQ5efoEmI9nhP_VpS3q--Irvy-SbSxR5in1-5s2Dd3vzRJoM0aWDK0FfL2wgLoarNcfFMx4tdCsyXJSMdESmGO0mu8z_oMIDTc6zl35DepuT08P7JT06ckaxqJxsD8Q9_fqadlnd3a2_C9b3q9Uy2USb-ewm3tSuWwdJHXRlsYI9QVCVN5CYYvsdmA3cB42hKfx5Gw8Giz13e7ylmsS3_QtA9Rfh58-PH9Vrd-WeROqlcalBRnMHfSNh8eb48X44OupKPql5moZAi7BBPDgZJ6UFg3hu_KBBO5L8okVrHe7C7rk1iai1-KcgvLKfXW7UgtkWeK1Lp9K0QZHTpwZEdRsL5AxpHTWss6op7-rkmvik2dUj9H1TcGcEDPONuSiHpaKs-cWv334wfII" target="_blank">
+    Open UML Diagram in Mermaid Chart
+  </a>
+
+</p>
+
+<img width="900" height="600" alt="Healthcare Platform-2025-12-11-185246" src="https://github.com/user-attachments/assets/d8846308-e3f5-4ba2-9015-eded79f25ad4" />
